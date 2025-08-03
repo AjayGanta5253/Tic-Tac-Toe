@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <h1>Tic Tac Toe</h1>
+
+  <div class="player-inputs">
+    <input type="text" id="playerX" placeholder="Enter Player X Name" /><br>
+    <input type="text" id="playerO" placeholder="Enter Player O Name" /><br>
+    <button onclick="startGame()">Start Game</button>
+  </div>
+
+  <div class="game-area" style="display: none;">
+    <div class="game-board" id="board"></div>
+
+    <p id="status"></p>
+
+    <div class="controls">
+      <button onclick="resetGame()">🔄 Reset Game</button>
+      <button onclick="resetScores()">🧹 Reset Scores</button>
+    </div>
+
+    <h3>🏆 Scoreboard</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Player</th>
+          <th>Wins</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td id="x-name"></td>
+          <td id="x-wins">0</td>
+        </tr>
+        <tr>
+          <td id="o-name"></td>
+          <td id="o-wins">0</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <audio id="win-sound" src="sounds/win.mp3"></audio>
+  <audio id="invalid-sound" src="sounds/invalid.mp3"></audio>
+  <audio id="draw-sound" src="sounds/draw.mp3"></audio>
+  <audio id="reset-sound" src="sounds/reset.mp3"></audio>
+
+  <script src="index.js"></script>
+</body>
+</html>

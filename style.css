@@ -1,0 +1,100 @@
+body {
+      font-family: Arial, sans-serif;
+      background-color: #f2f8ff;
+      text-align: center;
+      margin: 0;
+      padding: 20px;
+    }
+
+    h1 {
+      color: #46c5b0;
+      margin-bottom: 20px;
+    }
+
+    .player-inputs {
+      background: #ffffff;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      padding: 20px;
+      border-radius: 12px;
+      width: 300px;
+      margin: 0 auto 30px auto;
+    }
+
+    .player-inputs input {
+      margin: 10px 0;
+      padding: 10px;
+      width: 90%;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+
+    .player-inputs button {
+      padding: 10px 20px;
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      margin-top: 10px;
+    }
+
+    .game-area {
+      max-width: 400px;
+      margin: 0 auto;
+    }
+
+    .game-board {
+      display: grid;
+      grid-template-columns: repeat(3, 100px);
+      gap: 10px;
+      margin: 20px auto;
+    }
+
+    .cell {
+      width: 100px;
+      height: 100px;
+      font-size: 36px;
+      background-color: #ffffff;
+      border: 2px solid #ccc;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      border-radius: 8px;
+    }
+
+    .controls {
+      margin-bottom: 20px;
+    }
+
+    .controls button {
+      padding: 8px 15px;
+      margin: 0 5px;
+      font-size: 14px;
+      border-radius: 6px;
+      border: none;
+      background-color: #007BFF;
+      color: white;
+      cursor: pointer;
+    }
+
+    table {
+      width: 100%;
+      max-width: 300px;
+      margin: 0 auto;
+      border-collapse: collapse;
+      background-color: #edf6cb;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      padding: 12px;
+      border: 1px solid #150177;
+    }
+
+    th {
+      background-color: #a35f5f;
+    }
